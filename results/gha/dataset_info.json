@@ -1,0 +1,13 @@
+{
+  "scope": "gha",
+  "builds": 31915,
+  "repos": 33,
+  "fail_rate": 0.22014726617577943,
+  "train_n": 22340,
+  "val_n": 4787,
+  "test_n": 4788,
+  "train_fail": 0.2197851387645479,
+  "val_fail": 0.1846668059327345,
+  "test_fail": 0.2573099415204678,
+  "test_unseen_repo_share": 0.0
+}

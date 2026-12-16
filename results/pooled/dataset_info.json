@@ -1,0 +1,13 @@
+{
+  "scope": "pooled",
+  "builds": 53004,
+  "repos": 654,
+  "fail_rate": 0.22281337257565467,
+  "train_n": 37102,
+  "val_n": 7951,
+  "test_n": 7951,
+  "train_fail": 0.22796614737749987,
+  "val_fail": 0.1892843667463212,
+  "test_fail": 0.23229782417306,
+  "test_unseen_repo_share": 0.15432021129417683
+}

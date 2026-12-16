@@ -1,0 +1,4 @@
+karsilastirma,metrik,fark,ga_lo,ga_hi,p_yaklasik
+RF - LR,kazanılan süre @ atlanan başarısız <= %5 (test taraması),0.13244271276267733,-0.008442865021455226,0.3496757286282051,0.194
+XGB - LR,kazanılan süre @ atlanan başarısız <= %5 (test taraması),0.0008405625488794077,-0.026073604863337794,0.027361091317872906,0.976
+RF - XGB,kazanılan süre @ atlanan başarısız <= %5 (test taraması),0.13160215021379792,-0.009831120871902964,0.3487717423757882,0.17
